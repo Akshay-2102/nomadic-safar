@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-label="Soft green mountain landscape illustration">
+  <defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#d9e2d8"/><stop offset="1" stop-color="#f3eee2"/></linearGradient><linearGradient id="land" x2="0" y2="1"><stop stop-color="#829887"/><stop offset="1" stop-color="#455d4d"/></linearGradient></defs>
+  <path fill="url(#sky)" d="M0 0h1200v800H0z"/><circle cx="900" cy="170" r="74" fill="#e7cda8" opacity=".8"/>
+  <path fill="#afbcad" d="m0 510 210-210 146 124 185-217 220 245 145-165 294 216v297H0z"/>
+  <path fill="url(#land)" d="m0 590 239-149 169 124 194-156 233 179 166-114 199 133v193H0z"/>
+  <path fill="#294638" opacity=".6" d="M0 687q203-96 399 0t401 0 400 0v113H0z"/>
+</svg>

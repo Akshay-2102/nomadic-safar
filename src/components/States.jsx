@@ -1,0 +1,3 @@
+export function LoadingState() { return <div className="state-panel"><span className="loader" /><p>Finding your next somewhere…</p></div> }
+export function ErrorState({ message }) { return <div className="state-panel state-error"><p className="eyebrow">A LITTLE DETOUR</p><h2>We couldn’t load the journeys.</h2><p>{message}</p><p className="small-note">Check that <code>public/data/india_destinations.xlsx</code> has a Destinations sheet with the required columns.</p></div> }
+export function EmptyState() { return <div className="state-panel"><p className="eyebrow">THE MAP IS STILL UNFOLDING</p><h2>No destinations match just yet.</h2><p>Try another search or clear your filters.</p></div> }

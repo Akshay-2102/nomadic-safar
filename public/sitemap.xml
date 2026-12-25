@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://your-domain.example/</loc></url>
+  <url><loc>https://your-domain.example/trips</loc></url>
+  <url><loc>https://your-domain.example/destinations</loc></url>
+  <url><loc>https://your-domain.example/destinations/kashmir</loc></url>
+  <url><loc>https://your-domain.example/destinations/varanasi</loc></url>
+  <url><loc>https://your-domain.example/destinations/udupi</loc></url>
+  <url><loc>https://your-domain.example/destinations/meghalaya</loc></url>
+  <url><loc>https://your-domain.example/destinations/udaipur</loc></url>
+  <url><loc>https://your-domain.example/destinations/pondicherry</loc></url>
+  <url><loc>https://your-domain.example/destinations/wayanad</loc></url>
+  <url><loc>https://your-domain.example/destinations/hampi</loc></url>
+  <url><loc>https://your-domain.example/destinations/chikmagalur</loc></url>
+  <url><loc>https://your-domain.example/destinations/kerala</loc></url>
+  <url><loc>https://your-domain.example/destinations/ladakh</loc></url>
+  <url><loc>https://your-domain.example/destinations/madhya-pradesh</loc></url>
+  <url><loc>https://your-domain.example/destinations/coorg</loc></url>
+  <url><loc>https://your-domain.example/destinations/spiti-valley</loc></url>
+  <url><loc>https://your-domain.example/trips/kashmir-escape</loc></url>
+  <url><loc>https://your-domain.example/trips/varanasi-escape</loc></url>
+  <url><loc>https://your-domain.example/trips/udupi-escape</loc></url>
+  <url><loc>https://your-domain.example/trips/meghalaya-escape</loc></url>
+  <url><loc>https://your-domain.example/trips/udaipur-escape</loc></url>
+  <url><loc>https://your-domain.example/trips/pondicherry-escape</loc></url>
+  <url><loc>https://your-domain.example/trips/wayanad-escape</loc></url>
+  <url><loc>https://your-domain.example/trips/hampi-heritage-trail</loc></url>
+  <url><loc>https://your-domain.example/trips/chikmagalur-escape</loc></url>
+  <url><loc>https://your-domain.example/trips/kerala-escape</loc></url>
+  <url><loc>https://your-domain.example/trips/ladakh-escape</loc></url>
+  <url><loc>https://your-domain.example/trips/madhya-pradesh-escape</loc></url>
+  <url><loc>https://your-domain.example/trips/coorg-escape</loc></url>
+  <url><loc>https://your-domain.example/trips/spiti-valley-escape</loc></url>
+</urlset>
